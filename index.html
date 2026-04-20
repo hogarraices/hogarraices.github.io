@@ -29,7 +29,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap" />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap" /></noscript>
 
     <style>
       :root {
@@ -272,9 +273,10 @@
         src="images/logo.jpeg"
         alt="Hogar Raíces"
         class="logo"
-        width="140"
-        height="140"
+        width="180"
+        height="167"
         fetchpriority="high"
+        decoding="async"
       />
 
       <span class="eyebrow">Próximamente</span>
